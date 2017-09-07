@@ -1,1 +1,4 @@
-Welcome to the tutorial wiki!
+This is a wiki associated with the tutorial exercise.
+
+We can use the Wiki to document changes and provide install and setup information associated with the repository.
+Wikis can be used as an alternative to the README file.
